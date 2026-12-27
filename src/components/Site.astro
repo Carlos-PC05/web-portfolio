@@ -171,8 +171,8 @@ const mailto = `mailto:${facts.email}`;
                 <div>
                   <h3 class="srow-role">
                     {c.role}
-                    {s.current && facts.internshipCompany && (
-                      <span class="srow-co"> · {facts.internshipCompany}</span>
+                    {s.company && (
+                      <span class="srow-co"> · {s.company}</span>
                     )}
                   </h3>
                   <p class="srow-line t-body">{c.line}</p>
