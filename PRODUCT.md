@@ -32,8 +32,8 @@ a record of true content, not as a design authority.
 
 ## Positioning
 
-Carlos is a final-year Computer Science student in Spain who is **already working as a
-Software Engineer intern**, with a project record spanning an unusually wide band for
+Carlos is a final-year Computer Science student in Spain who **completed a software
+development internship at Setenova**, with a project record spanning an unusually wide band for
 this career stage: a full-stack production web application, low-level parallel computing
 on both CPU and GPU, and two applied deep-learning models in medical imaging.
 
@@ -66,10 +66,6 @@ Currently open to work.
 
 ### Undecided / not yet supplied
 
-- The name of the company of the current Software Engineer internship. **Not known —
-  must not be invented.** The build carries it as an empty `internshipCompany` field in
-  `src/data/content.ts`; while empty the season row simply shows the role with no
-  employer, and filling the field makes it appear. Nothing is displayed as a placeholder.
 - Screenshots or live demo URLs for the projects. None have been supplied.
 - A downloadable CV/résumé file. Not supplied.
 - Repositories for the CUDA/OpenMP project and the Skin Lesion Segmentation project.
@@ -120,8 +116,7 @@ fact. Nothing outside this list may be presented as fact.
 
 ### Experience
 
-- **Software Engineer Intern** — current, alongside final year of study. Employer not yet
-  supplied.
+- **Software Developer Intern at Setenova** — June–December 2026.
 - **Programming Teacher** — Summer 2026. Teaching programming to children aged 8–12.
 - **Sport Model** — August 2025. Worked with the Spanish sport brand Musai Brand,
   promoting the brand and its services.
@@ -137,8 +132,8 @@ fact. Nothing outside this list may be presented as fact.
 
 ### Explicit absences — must never be fabricated
 
-No testimonials. No client logos. No named employers beyond DeSales University and Musai
-Brand. No metrics, benchmarks, accuracy figures, or user counts for any project. No press.
+No testimonials. No client logos. No named employers beyond Setenova, DeSales University,
+and Musai Brand. No metrics, benchmarks, accuracy figures, or user counts for any project. No press.
 No awards. No product screenshots.
 
 ## Product Principles

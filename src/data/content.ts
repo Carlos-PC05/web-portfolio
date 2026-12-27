@@ -10,9 +10,6 @@ export const facts = {
   github: 'https://github.com/Carlos-PC05',
   linkedin: 'https://www.linkedin.com/in/carlos-parra-camacho',
   instagram: 'https://www.instagram.com/carrlit0s_/',
-  /* TODO(carlos): add the company name for the current internship and it will
-     appear automatically in the season record. Left blank rather than guessed. */
-  internshipCompany: '',
 };
 
 type ProjectCopy = { position: string; title: string; line: string };
@@ -88,20 +85,7 @@ export const projects: {
 
 type SeasonCopy = { role: string; when: string; line: string };
 
-export const season: { current: boolean; en: SeasonCopy; es: SeasonCopy }[] = [
-  {
-    current: true,
-    en: {
-      role: 'Software Engineer Intern',
-      when: 'Now',
-      line: 'Gaining hands-on experience in agentic software development, teamwork, PostgreSQL, FastAPI, React, Git and Docker.',
-    },
-    es: {
-      role: 'Ingeniero de software en prácticas',
-      when: 'Actualmente',
-      line: 'Adquiriendo experiencia práctica en desarrollo de software agéntico, trabajo en equipo, PostgreSQL, FastAPI, React, Git y Docker.',
-    },
-  },
+export const season: { current: boolean; company?: string; en: SeasonCopy; es: SeasonCopy }[] = [
   {
     current: true,
     en: {
@@ -113,6 +97,20 @@ export const season: { current: boolean; en: SeasonCopy; es: SeasonCopy }[] = [
       role: 'Desarrollador de software freelance',
       when: 'Actualmente',
       line: 'Desarrollando proyectos de software para clientes de principio a fin.',
+    },
+  },
+  {
+    current: false,
+    company: 'Setenova',
+    en: {
+      role: 'Software Developer Intern',
+      when: 'June–December 2026',
+      line: 'Gained hands-on experience in agentic software development, teamwork, PostgreSQL, FastAPI, React, Git and Docker.',
+    },
+    es: {
+      role: 'Desarrollador de software en prácticas',
+      when: 'Junio–diciembre de 2026',
+      line: 'Adquirí experiencia práctica en desarrollo de software agéntico, trabajo en equipo, PostgreSQL, FastAPI, React, Git y Docker.',
     },
   },
   {
@@ -170,7 +168,7 @@ export const ui = {
     htmlLang: 'en',
     title: 'Carlos Parra Camacho — Software Engineer',
     meta:
-      'Final-year Computer Science student and software engineer intern in Spain. Full-stack web, CUDA parallel computing, and deep learning on medical images.',
+      'Final-year Computer Science student in Spain with software development experience at Setenova. Full-stack web, CUDA parallel computing, and deep learning on medical images.',
     skip: 'Skip to content',
     navLabel: 'Sections',
     spine: ['Software engineer', 'Spain', 'Open to work', '2026'],
@@ -178,7 +176,7 @@ export const ui = {
     projectsWord: 'projects',
     projectWord: 'project',
     nav: { squad: 'Squad', season: 'Season', profile: 'Profile', contact: 'Contact' },
-    role: 'Final-year Computer Science student · Software engineer intern',
+    role: 'Final-year Computer Science student · Freelance software developer',
     thesis:
       'Full-stack web, CUDA on the GPU, and deep learning on medical images. Four projects, three very different disciplines.',
     status: 'Open to work',
@@ -190,7 +188,7 @@ export const ui = {
     seasonSub: 'Where I have been working, most recent first.',
     profileTitle: 'The profile',
     profileLead:
-      'I am Carlos, a final-year Computer Science student in Spain, currently working as a software engineer intern. Alongside my internship, I build software projects for freelance clients. I like problems that sit at different altitudes — a Flask marketplace one month, a CUDA kernel the next, a U-Net after that.',
+      'I am Carlos, a final-year Computer Science student in Spain. I completed a software development internship at Setenova and build software projects for freelance clients. I like problems that sit at different altitudes — a Flask marketplace one month, a CUDA kernel the next, a U-Net after that.',
     profileTeach:
       'I also teach programming and robotics to kids aged 8 to 12, which is the fastest way I know to find out whether you actually understand something.',
     offPitch: 'Off the pitch',
@@ -206,7 +204,7 @@ export const ui = {
     htmlLang: 'es',
     title: 'Carlos Parra Camacho — Ingeniero de software',
     meta:
-      'Estudiante de último curso de Ingeniería Informática e ingeniero de software en prácticas en España. Web full-stack, computación paralela con CUDA y deep learning sobre imagen médica.',
+      'Estudiante de último curso de Ingeniería Informática en España con experiencia en desarrollo de software en Setenova. Web full-stack, computación paralela con CUDA y deep learning sobre imagen médica.',
     skip: 'Ir al contenido',
     navLabel: 'Secciones',
     spine: ['Ingeniero de software', 'España', 'Disponible', '2026'],
@@ -214,7 +212,7 @@ export const ui = {
     projectsWord: 'proyectos',
     projectWord: 'proyecto',
     nav: { squad: 'Plantilla', season: 'Temporada', profile: 'Perfil', contact: 'Contacto' },
-    role: 'Estudiante de último curso de Ingeniería Informática · Ingeniero de software en prácticas',
+    role: 'Estudiante de último curso de Ingeniería Informática · Desarrollador de software freelance',
     thesis:
       'Web full-stack, CUDA en la GPU y deep learning sobre imagen médica. Cuatro proyectos, tres disciplinas muy distintas.',
     status: 'Disponible para trabajar',
@@ -226,7 +224,7 @@ export const ui = {
     seasonSub: 'Dónde he trabajado, de lo más reciente a lo más antiguo.',
     profileTitle: 'El perfil',
     profileLead:
-      'Soy Carlos, estudiante de último curso de Ingeniería Informática en España y actualmente ingeniero de software en prácticas. Además de mis prácticas, desarrollo proyectos de software para clientes freelance. Me gustan los problemas de distinta naturaleza — un mercado en Flask un mes, un kernel de CUDA al siguiente y una U-Net después.',
+      'Soy Carlos, estudiante de último curso de Ingeniería Informática en España. Completé mis prácticas de desarrollo de software en Setenova y desarrollo proyectos de software para clientes freelance. Me gustan los problemas de distinta naturaleza — un mercado en Flask un mes, un kernel de CUDA al siguiente y una U-Net después.',
     profileTeach:
       'También enseño programación y robótica a niños de 8 a 12 años, que es la forma más rápida que conozco de descubrir si de verdad entiendes algo.',
     offPitch: 'Fuera del campo',

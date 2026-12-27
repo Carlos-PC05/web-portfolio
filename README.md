@@ -50,9 +50,6 @@ hero at 1200×630, save it as `public/og.png`, and add to `src/layouts/Base.astr
 Everything on this site is traceable to your old site or to your answers. Nothing was
 filled in with plausible-sounding fiction. These gaps are real and are yours to close:
 
-- **Your internship company.** `facts.internshipCompany` in `src/data/content.ts` is an
-  empty string. While it is empty the season row shows the role with no employer — no
-  placeholder text is displayed. Fill it in and it appears automatically.
 - **Repos for projects 02 and 04.** The CUDA/OpenMP and Skin Lesion projects show
   "No public repository" / "Sin repositorio público". If those repos exist, add the URL
   to `repo` and the link replaces the note.
